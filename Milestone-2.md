@@ -1,13 +1,15 @@
 Steps to make kubernetes to work : 
 
-Master Instance : ubuntu@149.165.171.111
-Slave Instance (a) : ubuntu@149.165.171.130
+- Master Instance : ubuntu@149.165.171.111
+- Slave Instance (a) : ubuntu@149.165.171.130
                (b) : ubuntu@149.165.171.148
 
 Website up and running on : http://149.165.171.111:30000/ 
 
 
-```cd SquirtleSquad/Kubes2/
+```
+#please clone https://github.com/airavata-courses/SquirtleSquad.git and git checkout Milestone-2 branch
+cd SquirtleSquad/Kubes2/
 #delete all containers
 kubectl delete deployment,svc apigateway usermanagement sessionmanagement dataretrieval modelexecution inference
 kubectl delete deployment zookeeper-dep kafka-dep
