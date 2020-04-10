@@ -1,6 +1,6 @@
-Steps to make kubernetes to work : 
+~Steps to make kubernetes to work : 
 
-cd SquirtleSquad/Kubes2/
+```cd SquirtleSquad/Kubes21/
 #delete all containers
 kubectl delete deployment,svc apigateway usermanagement sessionmanagement dataretrieval modelexecution inference
 kubectl delete deployment zookeeper-dep kafka-dep
@@ -22,7 +22,7 @@ kubectl get pods
 kubectl logs <pod name>
 
 #scaling deployments example
-kubectl scale deployment/apigateway deployment/usermanagement deployment/sessionmanagement deployment/dataretrieval deployment/modelexecution deployment/inference --replicas=3
+kubectl scale deployment/apigateway deployment/usermanagement deployment/sessionmanagement deployment/dataretrieval deployment/modelexecution deployment/inference --replicas=3```
 
 
 
