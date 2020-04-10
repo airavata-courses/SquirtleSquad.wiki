@@ -1,12 +1,10 @@
 Steps to make kubernetes to work : 
 
-
-
 Master Instance : ubuntu@149.165.171.111
 Slave Instance (a) : ubuntu@149.165.171.130
                (b) : ubuntu@149.165.171.148
 
-Website link : http://149.165.171.111:30000/ 
+Website up and running on : http://149.165.171.111:30000/ 
 
 
 ```cd SquirtleSquad/Kubes2/
