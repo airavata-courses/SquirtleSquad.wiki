@@ -22,9 +22,8 @@ kubectl get pods
 kubectl logs <pod name>
 
 #scaling deployments example
-kubectl scale deployment/apigateway deployment/usermanagement deployment/sessionmanagement deployment/dataretrieval deployment/modelexecution deployment/inference --replicas=3```
-
-
+kubectl scale deployment/apigateway deployment/usermanagement deployment/sessionmanagement deployment/dataretrieval deployment/modelexecution deployment/inference --replicas=3
+```
 
 
 Testing:
