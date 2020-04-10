@@ -1,3 +1,32 @@
+Steps to make kubernetes to work : 
+
+cd SquirtleSquad/Kubes2/
+#delete all containers
+kubectl delete deployment,svc apigateway usermanagement sessionmanagement dataretrieval modelexecution inference
+kubectl delete deployment zookeeper-dep kafka-dep
+kubectl delete svc zookeeper kafka-service
+
+#create containers
+kubectl apply -f message.yml
+kubectl apply -f apigateway.yml 
+kubectl apply -f usermanagement.yml
+kubectl apply -f sessionmanagement.yml
+kubectl apply -f dataretrieval.yml 
+kubectl apply -f modelexecution.yml 
+kubectl apply -f inference.yml
+
+#view pods
+kubectl get pods
+
+#view pod logs
+kubectl logs <pod name>
+
+#scaling deployments example
+kubectl scale deployment/apigateway deployment/usermanagement deployment/sessionmanagement deployment/dataretrieval deployment/modelexecution deployment/inference --replicas=3
+
+
+
+
 Testing:
 
 CI/CD : Travis CI
@@ -12,4 +41,15 @@ JMeter Results :
 
 ![jmeter 500 - 1 replica![jmeter 1000 - 1 replica](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%201000.png?raw=true)](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%20500.png?raw=true)
 
-1000 Users :![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%201000.png?raw=true)
+![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%201000.png?raw=true)
+
+graph aggregate : 
+
+![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/graph%20result.png?raw=true)
+
+
+
+
+
+
+
