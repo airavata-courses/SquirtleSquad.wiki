@@ -1,6 +1,6 @@
 ~Steps to make kubernetes to work : 
 
-```cd SquirtleSquad/Kubes21/
+```cd SquirtleSquad/Kubes2/
 #delete all containers
 kubectl delete deployment,svc apigateway usermanagement sessionmanagement dataretrieval modelexecution inference
 kubectl delete deployment zookeeper-dep kafka-dep
@@ -46,9 +46,17 @@ graph aggregate :
 
 ![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/graph%20result.png?raw=true)
 
+3 Replicas : 
 
+graph aggregate : ![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/3%20replicas/graph%20result.png?raw=true)
 
+5 Replicas : 
 
+graph aggregate : 
+![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/5%20replicas/graph%20result.png?raw=true)
+
+JMeter Summary Report : 
+![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/5%20replicas/jmeter%201000.png?raw=true)
 
 
 
