@@ -12,3 +12,4 @@ JMeter Results :
 
 ![jmeter 500 - 1 replica![jmeter 1000 - 1 replica](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%201000.png?raw=true)](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%20500.png?raw=true)
 
+1000 Users :![](https://github.com/airavata-courses/SquirtleSquad/blob/Milestone-2/jmeter/1%20replica/jmeter%201000.png?raw=true)
