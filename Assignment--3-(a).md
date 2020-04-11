@@ -5,16 +5,18 @@ As of now , [apache-mft](https://github.com/apache/airavata-mft) supports only S
 
 ### Implementation : 
 ## Step 1 : 
- - In depth understanding of the APIs and underlying technology behind different cloud storage platforms
+ - In depth understanding of the APIs and underlying technology behind different cloud storage platforms.
  - Setting up MFT on the local machine and understand its implementation and its working.
 ## Step 2 : 
  - Choosing the cloud platform with a good support for streaming input-output data.
  - Create a custom python API client that can expose the MFT server, for further implementation extension.
 ## Step 3 : 
  - Create a working version of the file transfer using the current configuration of the secret service.
+ - Thoroughly test our implementation.
+ - Deploy our working setup on kubernetes. 
 ## Step 4 : 
- - Thoroughly test our implementation
- - Deploy our working setup on kubernetes 
+ - If time permits, we would like to replace the current configuration of the secret service to work with the 
+   custos api.
 
 ### Technologies to be Utilized : 
  - python 
