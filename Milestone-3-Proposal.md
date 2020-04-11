@@ -24,7 +24,7 @@ As of now , [apache-mft](https://github.com/apache/airavata-mft) supports only S
  - google drive api
 
 ## Thread for discussion : 
-
+ - https://lists.apache.org/list.html?dev@airavata.apache.org:2020-04
 
 
 
