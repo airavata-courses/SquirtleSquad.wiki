@@ -24,7 +24,6 @@ As of now , [apache-mft](https://github.com/apache/airavata-mft) supports only S
  - google drive api
 
 ## Thread for discussion : 
- - https://github.com/airavata-courses/SquirtleSquad/wiki/Milestone-3-Proposal
-
+ - https://lists.apache.org/thread.html/r700b3b2a93d51909f3667aaa15689bc6bac2f63d114c567caea4e0a9%40%3Cdev.airavata.apache.org%3E
 
 
