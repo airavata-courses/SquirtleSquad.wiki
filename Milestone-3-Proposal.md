@@ -2,6 +2,13 @@
 As we delved deeper into the functionality of the [apache-mft](https://github.com/apache/airavata-mft) architecture , we quickly understood that it can be extended to a multitude of other file sharing services.
 As of now , [apache-mft](https://github.com/apache/airavata-mft) supports only SCP communication , we would like to expand its support to cloud storage services.
 
+## Service mesh Implementation:
+We have observed that our system seems to falter after the number of users/clients exceeds 1000, this serves as a bottleneck that we would like to tackle by using a leading Service Mesh technology like linkerd, or istio. 
+We plan to try other systems like kong and envoy to see if they can offer any performance advantages to our current system.  
+The perfomance advantage would mainly come about in the different service meshes support for circuit breaking.
+As linkerd seems to have a inbuilt support for testing "backpressure" , we would like to test our system with it.
+
+
 
 ## Implementation : 
 ### Step 1 : 
