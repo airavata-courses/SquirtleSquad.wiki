@@ -1,12 +1,10 @@
 ## Problem Statement : 
 
-a) We have observed that our system seems to falter after the number of users/clients exceeds 1000, this serves as a bottleneck that we would like to tackle by using a leading Service Mesh technology like linkerd, or istio. 
+We have observed that our system seems to falter after the number of users/clients exceeds 1000, this serves as a bottleneck that we would like to tackle by using a leading Service Mesh technology like linkerd, or istio. 
+As the service mesh architecture has been a relatively new addition to the software development arena. We would like to address the issue with secure access to our services, and securing the communication between micro-services through the use of in-built features in istio and linkerd to test their viability.
 
-b) As the service mesh architecture has been a relatively new addition to the software development arena. We would like to address the issue with secure access to our services, and securing the communication between micro-services through the use of in-built features in istio and linkerd to test their viability.
-
-c) We also noticed that the traffic to the endpoints on our system do not natively support load balancing, we plan to implement the load-balancing features on istio and linkerd.
-
-d) The sidecar implementations of service meshes like istio and convoy also provide additional secure communication pipelines between essential microservices, we would like to test and compare between the different service meshes.
+We also noticed that the traffic to the endpoints on our system do not natively support load balancing, we plan to implement the load-balancing features on istio and linkerd.
+The sidecar implementations of service meshes like istio and convoy also provide additional secure communication pipelines between essential microservices, we would like to test and compare between the different service meshes.
 
 
 ## Service mesh Implementation:
