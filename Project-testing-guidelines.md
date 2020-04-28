@@ -9,4 +9,6 @@ password : admin123
 
 ## Continuous Integration Pipeline : 
 
-We have utilized travis-ci for the current implementation of Continuous Integration , visit 
+We have utilized travis-ci for the current implementation of Continuous Integration , 
+The builds are generated as soon as the commit has been published . 
+You can view the builds on this link --> https://travis-ci.org/github/airavata-courses/SquirtleSquad/builds
