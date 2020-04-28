@@ -4,7 +4,6 @@ The Jenkins build server is hosted at [Jenkins Server](http://149.165.171.111:80
 
 ```
 Jenkins username : admin
-
 password : admin123 
 ```
 
