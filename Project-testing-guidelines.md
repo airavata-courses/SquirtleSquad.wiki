@@ -1,6 +1,6 @@
 ## Continuous Deployment Pipeline :
 
-The Jenkins build server is hosted at [Jenkins Server](http://149.165.171.111:8080/)
+The Jenkins build server is hosted at [Jenkins (http://149.165.171.111:8080/)](http://149.165.171.111:8080/)
 
 ```
 Jenkins username : admin
