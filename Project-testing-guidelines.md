@@ -11,4 +11,5 @@ password : admin123
 
 We have utilized travis-ci for the current implementation of Continuous Integration , 
 The builds are generated as soon as the commit has been published . 
-You can view the builds on this link --> https://travis-ci.org/github/airavata-courses/SquirtleSquad/builds
+You can view the builds  [here](https://travis-ci.org/github/airavata-courses/SquirtleSquad/builds) 
+Link -> https://travis-ci.org/github/airavata-courses/SquirtleSquad/builds
