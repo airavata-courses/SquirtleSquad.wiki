@@ -34,7 +34,6 @@ kubectl logs <pod name>
 kubectl scale deployment/apigateway deployment/usermanagement deployment/sessionmanagement deployment/dataretrieval deployment/modelexecution deployment/inference --replicas=3
 ```
 
-
 Testing:
 
 CI/CD : Travis CI
