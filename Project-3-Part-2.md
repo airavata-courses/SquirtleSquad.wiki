@@ -41,6 +41,9 @@ https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x
 
 Tests :- [link]([kiali and jaeger tests](https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x))
 
+You can confirm our results by downloading jmeter from the following link: http://jmeter.apache.org/download_jmeter.cgi
+Execute the jmeter script in the /bin folder. In the jmeter open the 'Graph Results test-1.jmx' file present in the /jmeter directory of our Milestone-2 branch. Under Thread Groups, select the number of concurrent thread to be executed and click the play button. You can view the results in the summary graph.
+
 
 # Contribution   
 - ## Anurag   
