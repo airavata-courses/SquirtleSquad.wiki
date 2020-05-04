@@ -2,6 +2,12 @@
 We posit that a microservice architecture should be integrated with a strong service mesh service to fully take advantages that each service mesh offers. 
 As we started implementing different service mesh architectures we have found that each of the technologies have a multitude of unique configuration requirements to begin with the configuration process. When trying to utilise the linkerd’s in-built graphing feature grafana , it was configured with a DNS reroute disabled which prevented the tunnelling of the hosted localhost port. 
 
+The setup of istio as a service mesh was a tumultuous affair but it provides unique advantages to the overall architecture which are not explicitly observable through low throughput numbers. 
+Unique features of istio:
+The Traffic management of istio’s architecture is heavily dependant on its unique approach to Virtual Services and their configuration.
+Distinct sidecar proxies that communicate through mLTS.
+
+
 
 
 
@@ -27,13 +33,9 @@ As we started implementing different service mesh architectures we have found th
 
 - ## Shanmukha  
 
-As we started implementing different service mesh architectures we have found that each of the technologies have a multitude of unique configuration requirements to begin with the configuration process. When trying to utilise the linkerd’s in-built graphing feature grafana , it was configured with a DNS reroute disabled which prevented the tunnelling of the hosted localhost port. 
 Which can be routed through the ssh protocol through ssh local forwarding . 
 Downside of using this method : This method caused timeout issues with the protocol port IDs.
-The setup of istio as a service mesh was a tumultuous affair but it provides unique advantages to the overall architecture which are not explicitly observable through low throughput numbers. 
-Unique features of istio:
-The Traffic management of istio’s architecture is heavily dependant on its unique approach to Virtual Services and their configuration.
-Distinct sidecar proxies that communicate through mLTS.
+
 
 Commits : 
 https://github.com/airavata-courses/SquirtleSquad/commit/bdcce951da8461e761fca07ac91dafb1258c0ad4
