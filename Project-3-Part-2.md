@@ -1,6 +1,7 @@
-
+> 
 We posit that a microservice architecture should be integrated with a strong service mesh service to fully take advantages that each service mesh offers. 
 As we started implementing different service mesh architectures we have found that each of the technologies have a multitude of unique configuration requirements to begin with the configuration process. When trying to utilise the linkerd’s in-built graphing feature grafana , it was configured with a DNS reroute disabled which prevented the tunnelling of the hosted localhost port. 
+
 
 ## Methodology : 
 
@@ -18,6 +19,8 @@ We had planned to implement linkerd service mesh but we faced unique hurdles dur
 ## Problem Statement Development : 
 
 Through the software development cycle , we played with a variety of development patterns that we had to keep improving as the mode of interaction developed.
+Using kiali and jaeger : 
+[Visualisations](https://drive.google.com/open?id=1fe3UcCMAPfv2QccCJ3TivrEnON9szhEA)
 
 
 
