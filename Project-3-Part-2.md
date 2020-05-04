@@ -13,7 +13,7 @@ Add your stuff
   - ### Debugging
        - I spent a huge time debugging various errors while deploying our application through Istio. Commits: 3d309598072320f34fe10012a37f00c76b1bc52b, f98860108370c77f0f3f99807f87a4c8a108561f, 1baf67f9e17b384377b054962f2abe70bf3e9860, 42e8293001271971099de9a3a94c5496d316732b, 36797183940bbc1d32f5816a0547889934303ab7.
  ## Sathyan
-  1) Resolved any issues involved with Kubernetes and its deployment.
+  1) Resolved any issues involving Kubernetes and its deployment.
   2) Performed Testing for different number of replicas of the services which helped identify bottlenecks in the system.
   3) Resolved any issues regarding API-gateway, user-management and session-management involving their deployment on Kubernetes and Istios.
   
