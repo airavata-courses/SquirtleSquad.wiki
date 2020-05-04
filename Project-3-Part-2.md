@@ -10,5 +10,18 @@ Add your stuff
        - We were advised to shift our CD from travis to Jenkins. I set up the Jenkins CD for our application running Kubernetes without Isitio. Commit: 2ec64d956f8648835a1e6efe105a66659ff1c31b.
   - ### Created a new data retrieval service
        - Previous version written in GO had a very complicated implementation of Kafka and debugging was very difficult. I created a python version of the same with a much simpler code 
-- ## Sathyan   
+- ## Sathyan
+- ## Sathyan
+  1) Resolved any issues involved with Kubernetes and its deployment.
+  2) Performed Testing for different number of replicas of the services which helped identify bottlenecks in the system.
+  3) Designed UI and developed API-gateway, user management and session management services and resolved any issues in their deployment on Kubernetes and Istios.
+  
+ Issues Resolved:
+ https://github.com/airavata-courses/SquirtleSquad/issues/44
+ 
+ Commits
+ https://github.com/airavata-courses/SquirtleSquad/commit/0a2190aa141c998cd8165c7296a5d2c1e21741df
+ https://github.com/airavata-courses/SquirtleSquad/commit/ff844480ca22bc9e21bd88559f663836f1d0d6a4
+ https://github.com/airavata-courses/SquirtleSquad/commit/7fba04f9d7b7c9b65145434d64b71e188f5655ee
+
 - ## Shanmukha   
