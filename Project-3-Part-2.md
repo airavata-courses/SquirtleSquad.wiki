@@ -26,9 +26,10 @@ Using kiali and jaeger :
 ## Testing:
 We ran jmeter test with various different replication specs of our services. We found that given our current implementation, scaling up the services only resulted in more error rates and slower throughput. We further investigated this issue and found that the major bottleneck of our application to be the Kafka service pipeline. Since we can't scale it normally like other services. We found our tests to yield better results with a replication factor of 2. We conducted the test on replication factors of 1,2,3,4 and 5.
 - Test with replication of 1
-- Test with replication of 1
-- Test with replication of 1
-- Test with replication of 1
+- Test with replication of 2
+- Test with replication of 3
+- Test with replication of 4
+- Test with replication of 5
 
 
 # Contribution   
