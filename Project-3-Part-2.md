@@ -14,6 +14,10 @@ Distinct sidecar proxies that communicate through mLTS.
 We had planned to implement linkerd service mesh but we faced unique hurdles during setup itself.
 
 
+## Problem Statement Development : 
+
+Through the software development cycle , we played with a variety of development patterns that we had to keep improving as the mode of interaction developed.
+
 
 
 
@@ -41,6 +45,7 @@ We had planned to implement linkerd service mesh but we faced unique hurdles dur
 - ## Shanmukha  
 
 a) Working with the istio sidecar setup and configuration, and setting up the different graphing software (grafana and jaeger)
+
 b) Configured the istio sidecar setup. although our initial proposal outlined our plan to integrate linkerd as well , but this process served a unique hurdle as the default setup came with a DNS re-routing issue that prevented exposing the dashboard.
 
 
