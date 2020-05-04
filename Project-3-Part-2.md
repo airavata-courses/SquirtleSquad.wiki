@@ -9,6 +9,7 @@ Unique features of istio:
 The Traffic management of istio’s architecture is heavily dependant on its unique approach to Virtual Services and their configuration.
 Distinct sidecar proxies that communicate through mLTS.
 
+
 ## Deviations from original proposal : 
 
 We had planned to implement linkerd service mesh but we faced unique hurdles during setup itself.
