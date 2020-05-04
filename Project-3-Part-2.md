@@ -52,6 +52,8 @@ a) Working with the istio sidecar setup and configuration, and setting up the di
 
 b) Configured the istio sidecar setup. although our initial proposal outlined our plan to integrate linkerd as well , but this process served a unique hurdle as the default setup came with a DNS re-routing issue that prevented exposing the dashboard.
 
+c) Worked on linkerd setup and configuration of the injected pods. [Discussions with linkerd community](https://linkerd.slack.com/archives/C89RTCWJF/p1588223636382600)
+
 
 Commits : 
 https://github.com/airavata-courses/SquirtleSquad/commit/bdcce951da8461e761fca07ac91dafb1258c0ad4
