@@ -1,5 +1,5 @@
 
-Add your stuff
+We posit that a microservice architecture should be integrated with a strong service mesh service to fully take advantages that each service mesh offers. 
 
 
 
@@ -12,7 +12,7 @@ Add your stuff
        - The previous version written in GO had a very complicated implementation of Kafka and debugging was very difficult. I created a python version of the same with much simpler implementation and better error handling. Commit: 1843c73be7cbf1cbb84a018225126ccc6fa215e9
   - ### Debugging
        - I spent a huge time debugging various errors while deploying our application through Istio. Commits: 3d309598072320f34fe10012a37f00c76b1bc52b, f98860108370c77f0f3f99807f87a4c8a108561f, 1baf67f9e17b384377b054962f2abe70bf3e9860, 42e8293001271971099de9a3a94c5496d316732b, 36797183940bbc1d32f5816a0547889934303ab7.
- ## Sathyan
+- ## Sathyan
   1) Resolved any issues involving Kubernetes and its deployment.
   2) Performed Testing for different number of replicas of the services which helped identify bottlenecks in the system.
   3) Resolved any issues regarding API-gateway, user-management and session-management involving their deployment on Kubernetes and Istios.
@@ -24,4 +24,26 @@ Add your stuff
  https://github.com/airavata-courses/SquirtleSquad/commit/0a2190aa141c998cd8165c7296a5d2c1e21741df
  https://github.com/airavata-courses/SquirtleSquad/commit/ff844480ca22bc9e21bd88559f663836f1d0d6a4
 
-- ## Shanmukha   
+- ## Shanmukha  
+
+As we started implementing different service mesh architectures we have found that each of the technologies have a multitude of unique configuration requirements to begin with the configuration process. When trying to utilise the linkerd’s in-built graphing feature grafana , it was configured with a DNS reroute disabled which prevented the tunnelling of the hosted localhost port. 
+Which can be routed through the ssh protocol through ssh local forwarding . 
+Downside of using this method : This method caused timeout issues with the protocol port IDs.
+The setup of istio as a service mesh was a tumultuous affair but it provides unique advantages to the overall architecture which are not explicitly observable through low throughput numbers. 
+Unique features of istio:
+The Traffic management of istio’s architecture is heavily dependant on its unique approach to Virtual Services and their configuration.
+Distinct sidecar proxies that communicate through mLTS.
+
+Commits : 
+https://github.com/airavata-courses/SquirtleSquad/commit/bdcce951da8461e761fca07ac91dafb1258c0ad4
+https://github.com/airavata-courses/SquirtleSquad/commit/c3acdeac4913ef33b16ca50ff4cc9507ebfa24a9
+
+Issues : 
+https://github.com/airavata-courses/SquirtleSquad/issues/44
+https://github.com/airavata-courses/SquirtleSquad/issues/43
+https://github.com/airavata-courses/SquirtleSquad/issues/41
+
+Bug Fixes :
+https://github.com/airavata-courses/SquirtleSquad/commit/5d24c60d0470e5830d181c32fa393bae1e9613af
+https://github.com/airavata-courses/SquirtleSquad/commit/716fc6d1db068e1d8be61b5e0e0d7526c639aa9c
+ 
