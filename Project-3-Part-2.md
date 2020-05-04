@@ -9,6 +9,11 @@ Unique features of istio:
 The Traffic management of istio’s architecture is heavily dependant on its unique approach to Virtual Services and their configuration.
 Distinct sidecar proxies that communicate through mLTS.
 
+## Deviations from original proposal : 
+
+We had planned to implement linkerd service mesh but we faced unique hurdles during setup itself.
+
+
 
 
 
@@ -35,8 +40,8 @@ Distinct sidecar proxies that communicate through mLTS.
 
 - ## Shanmukha  
 
-Which can be routed through the ssh protocol through ssh local forwarding . 
-Downside of using this method : This method caused timeout issues with the protocol port IDs.
+a) Working with the istio sidecar setup and configuration, and setting up the different graphing software (grafana and jaeger)
+b) Configured the istio sidecar setup. although our initial proposal outlined our plan to integrate linkerd as well , but this process served a unique hurdle as the default setup came with a DNS re-routing issue that prevented exposing the dashboard.
 
 
 Commits : 
