@@ -28,15 +28,15 @@ We ran jmeter test with various different replication specs of our services. We 
 
 - Test with replication of 2 : 
   
-  ![Image](https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x)
+https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x
 
 - Test with replication of 3 : 
 
-  ![Image](https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x)
+ https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x
 
 - Test with replication of 5
 
- ![Image](https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x)
+https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x
 
 
 Tests :- [link]([kiali and jaeger tests](https://drive.google.com/drive/folders/1k8Zn-6JWkiDfObnwkqzNnLkvOLNe9G-x))
